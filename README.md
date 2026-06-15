@@ -1,8 +1,3 @@
-Отличная база! У тебя уже есть сильный tone of voice (веб-3, деген, котомемы) и хороший набор инструментов. Я проведу рефакторинг, чтобы сделать профиль более **взрослым, структурированным и визуально дорогим**, не теряя при этом твою индивидуальность.
-
-Вот улучшенный вариант, который можно смело копировать в `README.md`:
-
-```markdown
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?color=%23F7B731&size=22&center=true&vCenter=true&width=600&lines=Systems+Architect+%26+DeFi+Builder;MEV+%7C+ZK+%7C+On-chain+Intelligence;Purring+through+the+mempool...">
